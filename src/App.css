@@ -1,0 +1,1321 @@
+* {
+  box-sizing: border-box;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app-shell {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  overflow: hidden;
+  background: var(--colorNeutralBackground1);
+  color: var(--colorNeutralForeground1);
+  border: 1px solid var(--colorNeutralStroke2);
+}
+
+.topbar {
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 8px 7px 11px;
+  border-bottom: 1px solid var(--colorNeutralStroke2);
+}
+
+.brand {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.app-logo,
+.mini-logo,
+.about-logo {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #0f6cbd, #115ea3);
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+
+.app-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.mini-logo {
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  font-size: 9px;
+}
+
+.about-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+.brand-copy {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.database-status {
+  color: var(--colorPaletteGreenForeground1);
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+}
+
+.more-wrap,
+.copy-wrap {
+  position: relative;
+}
+
+.more-menu {
+  position: absolute;
+  z-index: 30;
+  top: 36px;
+  right: 0;
+  width: 230px;
+  padding: 5px;
+  border: 1px solid var(--colorNeutralStroke2);
+  border-radius: 8px;
+  background: var(--colorNeutralBackground1);
+  box-shadow: var(--shadow16);
+}
+
+.more-menu button {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  gap: 8px;
+  align-items: start;
+  padding: 8px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--colorNeutralForeground1);
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.more-menu button:hover:hover {
+  background: var(--colorNeutralBackground1Hover);
+}
+
+.more-menu button svg svg {
+  margin-top: 2px;
+}
+
+.more-menu span span {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.more-menu b b {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.more-menu small small {
+  color: var(--colorNeutralForeground3);
+  font-size: 10px;
+}
+
+.main-tabs {
+  padding: 0 10px;
+  border-bottom: 1px solid var(--colorNeutralStroke2);
+}
+
+.main-tabs [role='tab'] {
+  flex: 1;
+}
+
+.content {
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 10px;
+  overscroll-behavior: contain;
+}
+
+.mode-switch {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 2px;
+  border-radius: 7px;
+  background: var(--colorNeutralBackground3);
+  border: 1px solid var(--colorNeutralStroke2);
+}
+
+.mode-button {
+  height: 29px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--colorNeutralForeground2);
+  cursor: pointer;
+}
+
+.mode-button:hover {
+  background: var(--colorNeutralBackground1Hover);
+}
+
+.mode-button.active {
+  background: var(--colorBrandBackground);
+  color: var(--colorNeutralForegroundOnBrand);
+  font-weight: 600;
+}
+
+.search-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.search-input {
+  width: 100%;
+}
+
+.filter-panel {
+  margin-top: 7px;
+  padding: 8px;
+  border: 1px solid var(--colorNeutralStroke2);
+  border-radius: 7px;
+  background: var(--colorNeutralBackground2);
+}
+
+.filter-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.category-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 7px;
+}
+
+.category-chip {
+  min-height: 24px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--colorNeutralStroke1);
+  background: var(--colorNeutralBackground1);
+  color: var(--colorNeutralForeground1);
+  cursor: pointer;
+  font-size: 10px;
+}
+
+.category-chip.selected {
+  border-color: var(--colorBrandStroke1);
+  color: var(--colorBrandForeground1);
+  background: var(--colorBrandBackground2);
+}
+
+.selection-block {
+  margin-top: 9px;
+  padding: 9px;
+  border: 1px solid var(--colorNeutralStroke2);
+  border-radius: 8px;
+  background: var(--colorNeutralBackground2);
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 1px 6px;
+}
+
+.text-action {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--colorBrandForeground1);
+  cursor: pointer;
+  font-size: 10px;
+}
+
+.selected-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 20px minmax(0, 1fr);
+  align-items: center;
+  min-height: 58px;
+  padding: 8px;
+  border-radius: 7px;
+  border: 1px solid var(--colorNeutralStroke2);
+  background: var(--colorNeutralBackground1);
+}
+
+.selected-card > div:not(.selection-divider) {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.selected-card strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.selected-label {
+  color: var(--colorNeutralForeground3);
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.selection-divider {
+  color: var(--colorNeutralForeground3);
+  text-align: center;
+}
+
+.action-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: 7px;
+}
+
+.suggestions-title {
+  margin-top: 12px;
+}
+
+.result-count {
+  color: var(--colorNeutralForeground3);
+}
+
+.suggestion-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--colorNeutralStroke3);
+}
+
+.suggestion-item {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 8px;
+  padding: 9px 2px 8px;
+  border-bottom: 1px solid var(--colorNeutralStroke3);
+  color: inherit;
+}
+
+.suggestion-item > .mini-logo {
+  margin-top: 1px;
+}
+
+.suggestion-copy {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.suggestion-primary {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.suggestion-secondary {
+  margin-top: 1px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--colorNeutralForeground2);
+  font-size: 10px;
+}
+
+.suggestion-category {
+  margin-top: 2px;
+  color: var(--colorNeutralForeground3);
+  font-size: 9px;
+}
+
+.suggestion-actions {
+  grid-column: 2;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 2px;
+  margin-top: 5px;
+}
+
+.result-actions {
+  display: inline-flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 3px;
+}
+
+.inline-action {
+  min-height: 27px;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 6px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--colorBrandForeground1);
+  cursor: pointer;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.inline-action:hover {
+  border-color: var(--colorNeutralStroke2);
+  background: var(--colorNeutralBackground1Hover);
+}
+
+.inline-action svg {
+  width: 15px;
+  height: 15px;
+}
+
+.copy-trigger svg:last-child {
+  width: 12px;
+  height: 12px;
+}
+
+.copy-menu {
+  position: absolute;
+  z-index: 25;
+  top: 31px;
+  right: 0;
+  width: 205px;
+  padding: 4px;
+  border: 1px solid var(--colorNeutralStroke2);
+  border-radius: 7px;
+  background: var(--colorNeutralBackground1);
+  box-shadow: var(--shadow16);
+}
+
+.copy-menu button {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 7px 8px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--colorNeutralForeground1);
+  text-align: left;
+  cursor: pointer;
+}
+
+.copy-menu button:hover {
+  background: var(--colorNeutralBackground1Hover);
+}
+
+.copy-menu-label {
+  color: var(--colorNeutralForeground3);
+  font-size: 9px;
+}
+
+.copy-menu b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.favorite-button {
+  width: 27px;
+  height: 27px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--colorNeutralForeground3);
+  cursor: pointer;
+}
+
+.favorite-button:hover {
+  background: var(--colorNeutralBackground3);
+  color: var(--colorPaletteYellowForeground1);
+}
+
+.live-row {
+  min-height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 5px;
+  padding-top: 4px;
+  border-top: 1px solid var(--colorNeutralStroke2);
+}
+
+.live-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.live-label svg {
+  color: var(--colorPaletteYellowForeground1);
+}
+
+.library-content {
+  padding-top: 8px;
+}
+
+.library-content > [role='tablist'] {
+  margin-bottom: 8px;
+}
+
+.library-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.library-item {
+  min-height: 67px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  padding: 8px 3px;
+  border-bottom: 1px solid var(--colorNeutralStroke3);
+}
+
+.library-copy {
+  min-width: 0;
+}
+
+.library-primary {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.library-secondary {
+  margin-top: 3px;
+  font-size: 10px;
+  color: var(--colorNeutralForeground2);
+}
+
+.library-meta {
+  margin-top: 2px;
+  font-size: 9px;
+  color: var(--colorNeutralForeground3);
+}
+
+.library-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-width: max-content;
+}
+
+.categories-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.category-strip {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+
+.library-category {
+  min-height: 31px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  padding: 4px 7px;
+  border: 1px solid var(--colorNeutralStroke2);
+  border-radius: 5px;
+  background: var(--colorNeutralBackground2);
+  color: var(--colorNeutralForeground1);
+  cursor: pointer;
+  font-size: 10px;
+}
+
+.library-category.selected {
+  border-color: var(--colorBrandStroke1);
+  background: var(--colorBrandBackground2);
+  color: var(--colorBrandForeground1);
+  font-weight: 600;
+}
+
+.library-category span {
+  color: var(--colorNeutralForeground3);
+  font-size: 9px;
+}
+
+.category-result-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 1px 4px;
+  border-bottom: 1px solid var(--colorNeutralStroke3);
+}
+
+.empty-state {
+  padding: 18px 8px;
+  color: var(--colorNeutralForeground3);
+  text-align: center;
+  font-size: 11px;
+}
+
+.statusbar {
+  min-height: 37px;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 5px 3px 8px;
+  border-top: 1px solid var(--colorNeutralStroke2);
+  background: var(--colorNeutralBackground2);
+}
+
+.status-action {
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 0;
+  padding: 3px 2px;
+  background: transparent;
+  color: var(--colorBrandForeground1);
+  cursor: pointer;
+  font-size: 10px;
+}
+
+.status-action svg,
+.conversion-status svg {
+  width: 15px;
+  height: 15px;
+}
+
+.conversion-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10px;
+}
+
+.conversion-status svg {
+  color: var(--colorPaletteGreenForeground1);
+}
+
+.notice-toast {
+  position: absolute;
+  z-index: 50;
+  left: 50%;
+  bottom: 45px;
+  transform: translateX(-50%);
+  max-width: calc(100% - 24px);
+  padding: 7px 10px;
+  border: 1px solid var(--colorNeutralStroke2);
+  border-radius: 6px;
+  background: var(--colorNeutralBackground1);
+  box-shadow: var(--shadow8);
+  color: var(--colorNeutralForeground1);
+  font-size: 10px;
+  text-align: center;
+}
+
+.overlay-panel {
+  position: absolute;
+  z-index: 40;
+  inset: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  background: var(--colorNeutralBackground1);
+}
+
+.overlay-head {
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 10px 9px 12px;
+  border-bottom: 1px solid var(--colorNeutralStroke2);
+}
+
+.overlay-head > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.overlay-subtitle {
+  color: var(--colorNeutralForeground3);
+}
+
+.settings-body,
+.stats-body,
+.about-body {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 12px;
+}
+
+.settings-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.settings-group {
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--colorNeutralStroke3);
+}
+
+.setting-mode {
+  margin-top: 7px;
+}
+
+.setting-row {
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--colorNeutralStroke3);
+}
+
+.setting-row > span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.setting-row b {
+  font-size: 11px;
+}
+
+.setting-row small {
+  color: var(--colorNeutralForeground3);
+  font-size: 9px;
+}
+
+.settings-note {
+  margin-top: 9px;
+  padding: 9px;
+  border-radius: 6px;
+  background: var(--colorNeutralBackground2);
+  color: var(--colorNeutralForeground3);
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.stats-body {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 18px 10px;
+  border: 1px solid var(--colorNeutralStroke2);
+  border-radius: 8px;
+  background: var(--colorNeutralBackground2);
+}
+
+.stat-card strong {
+  font-size: 30px;
+  color: var(--colorBrandForeground1);
+}
+
+.stat-card span {
+  color: var(--colorNeutralForeground3);
+  font-size: 10px;
+}
+
+.about-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.about-body p {
+  max-width: 320px;
+  margin: 8px 0;
+  color: var(--colorNeutralForeground2);
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.about-meta {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 7px 10px;
+  margin-top: 8px;
+  padding: 10px;
+  border: 1px solid var(--colorNeutralStroke2);
+  border-radius: 7px;
+  text-align: left;
+  font-size: 10px;
+}
+
+.about-meta span {
+  color: var(--colorNeutralForeground3);
+}
+
+@media (max-width: 350px) {
+  .brand-copy .database-status {
+    display: none;
+  }
+
+  .inline-action span {
+    display: none;
+  }
+
+  .category-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .selected-card {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .selection-divider {
+    transform: rotate(90deg);
+  }
+}
+
+
+.database-status-offline {
+  color: var(--colorPaletteMarigoldForeground2, #bc4b09);
+}
+
+/* Mil Abbr Step 13 — Favorites / About refinements
+   Append to the END of src/App.css. */
+
+.library-actions {
+  gap: 3px;
+}
+
+/* Reuse the existing Office-style action menu for both Insert and Copy. */
+.result-actions .copy-wrap {
+  display: inline-flex;
+}
+
+/* Developer credit in About */
+.developer-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-top: 4px;
+  padding: 10px;
+  border: 1px solid var(--colorNeutralStroke2);
+  border-radius: 7px;
+  background: var(--colorNeutralBackground2);
+  text-align: left;
+}
+
+.developer-card span {
+  color: var(--colorNeutralForeground3);
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.45px;
+}
+
+.developer-card b {
+  font-size: 11px;
+  color: var(--colorNeutralForeground1);
+}
+
+.developer-card small {
+  font-size: 10px;
+  color: var(--colorNeutralForeground2);
+}
+
+.copyright-note {
+  width: 100%;
+  margin-top: 3px;
+  padding: 9px 10px;
+  border-radius: 6px;
+  background: var(--colorNeutralBackground2);
+  color: var(--colorNeutralForeground3);
+  font-size: 9px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+/* Mil Abbr Step 18 — Alternatives panel
+   Append this file to the END of src/App.css. */
+
+.alternatives-panel {
+  margin-top: 8px;
+  border: 1px solid var(--colorNeutralStroke2);
+  border-radius: 8px;
+  background: var(--colorNeutralBackground2);
+  overflow: hidden;
+}
+
+.alternatives-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 11px 8px;
+  border-bottom: 1px solid var(--colorNeutralStroke2);
+}
+
+.alternatives-head > div:first-child {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.alternatives-help {
+  color: var(--colorNeutralForeground3);
+  line-height: 1.35;
+}
+
+.alternatives-list {
+  max-height: 210px;
+  overflow-y: auto;
+}
+
+.alternative-row {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--colorNeutralStroke3);
+}
+
+.alternative-row:last-child {
+  border-bottom: 0;
+}
+
+.alternative-index {
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  border-radius: 4px;
+  background: var(--colorNeutralBackground3);
+  color: var(--colorNeutralForeground3);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.alternative-copy {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.alternative-copy strong,
+.alternative-copy span,
+.alternative-copy small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.alternative-copy strong {
+  font-size: 12px;
+  color: var(--colorNeutralForeground1);
+}
+
+.alternative-copy span {
+  font-size: 10px;
+  color: var(--colorNeutralForeground2);
+}
+
+.alternative-copy small {
+  font-size: 9px;
+  color: var(--colorNeutralForeground3);
+}
+
+/* Mil Abbr Step 18.1 — Search-result Alternatives
+   Append to the END of src/App.css. */
+
+.result-alternatives-trigger {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  width: fit-content;
+  margin-top: 5px;
+  padding: 2px 0;
+  border: 0;
+  background: transparent;
+  color: var(--colorNeutralForeground3);
+  font: inherit;
+  font-size: 10px;
+  line-height: 1.2;
+  cursor: default;
+}
+
+.result-alternatives-trigger.available {
+  color: var(--colorBrandForeground1);
+  cursor: pointer;
+}
+
+.result-alternatives-trigger.available:hover {
+  text-decoration: underline;
+}
+
+.result-alternatives-trigger:disabled {
+  opacity: 0.72;
+}
+
+.result-alternatives-panel {
+  margin: -1px 4px 8px;
+  border: 1px solid var(--colorNeutralStroke2);
+  border-radius: 7px;
+  background: var(--colorNeutralBackground2);
+  overflow: hidden;
+}
+
+.result-alternatives-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 9px;
+  border-bottom: 1px solid var(--colorNeutralStroke2);
+}
+
+.result-alternatives-heading > div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.result-alternatives-heading strong {
+  font-size: 11px;
+  color: var(--colorNeutralForeground1);
+}
+
+.result-alternatives-heading span {
+  font-size: 9px;
+  line-height: 1.35;
+  color: var(--colorNeutralForeground3);
+}
+
+.result-alternatives-list {
+  max-height: 190px;
+  overflow-y: auto;
+}
+
+.result-alternative-row {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 9px;
+  border-bottom: 1px solid var(--colorNeutralStroke3);
+}
+
+.result-alternative-row:last-child {
+  border-bottom: 0;
+}
+
+.result-alternative-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+/* Keep alternative actions compact in the narrow Office task pane. */
+.result-alternative-actions .result-actions {
+  gap: 2px;
+}
+
+.result-alternative-actions .inline-action span {
+  display: none;
+}
+
+/* Mil Abbr Step 18.3 — Alternatives clarity + contextual suggestions
+   Append to END of src/App.css. */
+
+.disabled-button-wrap {
+  display: inline-flex;
+}
+
+.mapping-status {
+  margin-top: 6px;
+  padding: 6px 8px;
+  border: 1px solid var(--colorNeutralStroke3);
+  border-radius: 5px;
+  background: var(--colorNeutralBackground2);
+  color: var(--colorNeutralForeground3);
+  font-size: 9px;
+  line-height: 1.4;
+}
+
+.mapping-status.single {
+  border-left: 2px solid var(--colorNeutralStroke1);
+}
+
+.mapping-status.none {
+  border-left: 2px solid var(--colorPaletteRedBorder2);
+}
+
+.single-mapping-badge {
+  display: inline-flex;
+  width: fit-content;
+  margin-top: 5px;
+  padding: 2px 5px;
+  border: 1px solid var(--colorNeutralStroke3);
+  border-radius: 999px;
+  background: var(--colorNeutralBackground3);
+  color: var(--colorNeutralForeground3);
+  font-size: 9px;
+  line-height: 1.2;
+}
+
+/* Step 18.1 had a visible disabled Alternatives label.
+   Hide that old disabled state if its CSS is still appended below older rules. */
+.result-alternatives-trigger:not(.available) {
+  display: none;
+}
+
+/* Mil Abbr Step 18.5 — large-text conversion + mapping summary
+   Append to the END of src/App.css. */
+
+.mapping-status.block {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-left: 2px solid var(--colorBrandStroke1);
+}
+
+.mapping-status.block strong {
+  color: var(--colorNeutralForeground1);
+  font-size: 10px;
+}
+
+.mapping-status.block span {
+  color: var(--colorNeutralForeground3);
+  font-size: 9px;
+  line-height: 1.35;
+}
+
+.mapping-summary {
+  margin-top: 6px;
+  border: 1px solid var(--colorNeutralStroke3);
+  border-radius: 6px;
+  background: var(--colorNeutralBackground2);
+  overflow: hidden;
+}
+
+.mapping-summary-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--colorNeutralStroke3);
+  color: var(--colorNeutralForeground3);
+  font-size: 9px;
+}
+
+.mapping-summary-head b {
+  color: var(--colorNeutralForeground2);
+  font-weight: 600;
+}
+
+.mapping-summary-list {
+  max-height: 154px;
+  overflow-y: auto;
+}
+
+.mapping-summary-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 14px minmax(0, 0.72fr) auto;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--colorNeutralStroke3);
+  font-size: 9px;
+}
+
+.mapping-summary-row:last-child {
+  border-bottom: 0;
+}
+
+.mapping-summary-row > span:first-child,
+.mapping-summary-row strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mapping-summary-row strong {
+  color: var(--colorBrandForeground1);
+  font-size: 10px;
+}
+
+.mapping-arrow {
+  color: var(--colorNeutralForeground3);
+  text-align: center;
+}
+
+.mapping-summary-row small {
+  color: var(--colorNeutralForeground3);
+}
+
+.mapping-summary-more {
+  padding: 5px 8px;
+  border-top: 1px solid var(--colorNeutralStroke3);
+  color: var(--colorNeutralForeground3);
+  font-size: 9px;
+}
+
+/* Step 20 — Search clear button
+   Append to the END of src/App.css. */
+
+.search-clear-button {
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+  margin: 0 -2px 0 2px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--colorNeutralForeground3);
+  cursor: pointer;
+}
+
+.search-clear-button:hover {
+  background: var(--colorNeutralBackground3);
+  color: var(--colorNeutralForeground1);
+}
+
+.search-clear-button:focus-visible {
+  outline: 2px solid var(--colorStrokeFocus2);
+  outline-offset: -2px;
+}
+
+/* Step 22.1 — Word cursor-point word indicator
+   Append to the END of src/App.css. */
+
+.cursor-word-hint {
+  display: block;
+  margin-top: 3px;
+  color: var(--colorNeutralForeground3);
+  font-size: 9px;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+
+/* Step 23 — Performance & large conversion progress
+   Append to END of src/App.css. */
+
+.conversion-progress {
+  margin: 6px 10px 0;
+  padding: 7px 8px;
+  border: 1px solid var(--colorNeutralStroke3);
+  border-radius: 6px;
+  background: var(--colorNeutralBackground2);
+}
+
+.conversion-progress-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+  color: var(--colorNeutralForeground2);
+  font-size: 9px;
+}
+
+.conversion-progress-top b {
+  color: var(--colorBrandForeground1);
+  font-size: 9px;
+}
+
+.conversion-progress-track {
+  width: 100%;
+  height: 4px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--colorNeutralBackground3);
+}
+
+.conversion-progress-bar {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--colorBrandBackground);
+  transition: width 120ms linear;
+}
+
+/* Step 23.1 — High-speed Word engine + ETA
+   Append AFTER the Step 23 CSS at the END of src/App.css. */
+
+.conversion-progress-time {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 5px;
+  color: var(--colorNeutralForeground2);
+  font-size: 9px;
+  line-height: 1.25;
+}
+
+.conversion-progress-time small {
+  flex: 0 0 auto;
+  color: var(--colorNeutralForeground3);
+  font-size: 8px;
+  white-space: nowrap;
+}

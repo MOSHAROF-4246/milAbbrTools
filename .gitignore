@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Local runtime / certificates / generated trust material
+certs/
+.local-certs/
+.dev-certs/
+runtime-data/
+
+# Release binaries
+release/
+*.pkg
+*.exe
+*.msi
+
+# Generated patch / backup folders
+.step*/
+mil-abbr-step*/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# macOS
+.DS_Store
+
+# Windows / Visual Studio
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sw?
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Generated build artifacts
+.build/
+bin/

@@ -1,0 +1,742 @@
+/* Step 28 — Admin automation, sorting and release history */
+
+.admin-sort-select {
+  min-width: 154px;
+}
+
+.category-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+}
+
+.category-origin {
+  display: inline-flex;
+  align-items: center;
+  min-height: 18px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 9px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.category-origin.manual {
+  background: #eef6fc;
+  color: #0f548c;
+}
+
+.category-origin.auto {
+  background: #f2f2f2;
+  color: #616161;
+}
+
+.category-automation-panel {
+  margin-bottom: 14px;
+}
+
+.auto-category-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #ececec;
+}
+
+.auto-category-stats > div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+  border: 1px solid #ececec;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.auto-category-stats span {
+  color: #6b6b6b;
+  font-size: 10px;
+}
+
+.auto-category-stats b {
+  font-size: 18px;
+  font-weight: 650;
+}
+
+.category-suggestion {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  margin-top: -2px;
+  padding: 10px 11px;
+  border: 1px solid #d8e8f6;
+  border-radius: 8px;
+  background: #f6fbff;
+}
+
+.category-suggestion > div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.category-suggestion span,
+.category-suggestion small {
+  color: #616161;
+  font-size: 9px;
+}
+
+.category-suggestion b {
+  font-size: 11px;
+}
+
+.release-row-step28 {
+  grid-template-columns: 74px minmax(0, 1fr) auto auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.release-description {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.release-description small {
+  color: #a4262c;
+  font-size: 9px;
+}
+
+.release-download-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+@media (max-width: 960px) {
+  .auto-category-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .release-row-step28 {
+    grid-template-columns: 70px minmax(0, 1fr);
+  }
+
+  .release-meta,
+  .release-download-actions {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 720px) {
+  .auto-category-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .category-suggestion {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Step 28.1 — categorization preview */
+
+.auto-category-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.categorization-preview {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #ececec;
+}
+
+.preview-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.preview-summary > div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 9px 11px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.preview-summary span {
+  color: #616161;
+  font-size: 9px;
+}
+
+.preview-summary b {
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.preview-distribution {
+  margin-top: 10px;
+  padding: 11px;
+  border: 1px solid #d8e8f6;
+  border-radius: 8px;
+  background: #f8fbfe;
+}
+
+.preview-distribution-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.preview-distribution-head b {
+  font-size: 11px;
+}
+
+.preview-distribution-head span {
+  color: #616161;
+  font-size: 9px;
+}
+
+.preview-category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.preview-category-grid > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 8px;
+  border-radius: 6px;
+  background: #fff;
+  border: 1px solid #ebebeb;
+}
+
+.preview-category-grid span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #424242;
+  font-size: 9px;
+}
+
+.preview-category-grid b {
+  flex: 0 0 auto;
+  font-size: 10px;
+}
+
+@media (max-width: 960px) {
+  .preview-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .preview-category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .auto-category-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .preview-summary,
+  .preview-category-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Step 28.2 — Review Center, duplicate/conflict detector and bulk actions */
+
+.review-metric-grid .review-metric-button,
+.quality-grid button {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.review-metric-button {
+  border: 1px solid #e5e5e5;
+}
+
+.review-metric-button:hover,
+.quality-grid button:hover {
+  border-color: #b7d7f0;
+  background: #f7fbff;
+}
+
+.quality-panel {
+  margin-top: 14px;
+}
+
+.quality-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.quality-pill.ready {
+  color: #107c10;
+  background: #e6f4ea;
+}
+
+.quality-pill.warning {
+  color: #8a4b08;
+  background: #fff4ce;
+}
+
+.quality-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #ececec;
+}
+
+.quality-grid > button,
+.quality-grid > div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+  border: 1px solid #ececec;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.quality-grid span {
+  color: #5f5f5f;
+  font-size: 10px;
+}
+
+.quality-grid b {
+  font-size: 18px;
+  font-weight: 650;
+}
+
+.quality-grid small {
+  overflow: hidden;
+  color: #777;
+  font-size: 9px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.review-center-panel {
+  margin-top: 14px;
+}
+
+.review-panel-head {
+  align-items: flex-start;
+}
+
+.review-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 0 12px;
+  border-top: 1px solid #ececec;
+}
+
+.review-toolbar select {
+  min-height: 31px;
+  padding: 4px 8px;
+  border: 1px solid #d6d6d6;
+  border-radius: 5px;
+  background: #fff;
+  color: #242424;
+  font-size: 10px;
+}
+
+.review-selection-count {
+  margin-left: auto;
+  color: #616161;
+  font-size: 10px;
+}
+
+.review-table-wrap {
+  max-height: 620px;
+}
+
+.review-table {
+  min-width: 1060px;
+}
+
+.review-checkbox-col {
+  width: 34px;
+  text-align: center;
+}
+
+.review-checkbox-col input {
+  width: 14px;
+  height: 14px;
+}
+
+.review-row-subtext {
+  display: block;
+  max-width: 290px;
+  margin-top: 3px;
+  overflow: hidden;
+  color: #777;
+  font-size: 9px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.review-issue-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  max-width: 300px;
+}
+
+.review-issue-list > span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 18px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #fff4ce;
+  color: #7a3e00;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.review-issue-list .review-no-issue {
+  background: #f2f2f2;
+  color: #616161;
+}
+
+.reviewed-pill,
+.unreviewed-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.reviewed-pill {
+  color: #107c10;
+  background: #e6f4ea;
+}
+
+.unreviewed-pill {
+  color: #616161;
+  background: #f2f2f2;
+}
+
+@media (max-width: 960px) {
+  .quality-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .review-selection-count {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .quality-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Step 28.2.1 — Valid Variant & Multi-Mapping Review */
+
+.mapping-group-list {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 12px;
+}
+
+.mapping-group-card {
+  overflow: hidden;
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.mapping-group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 14px;
+  border-bottom: 1px solid #ececec;
+  background: #fafafa;
+}
+
+.mapping-group-head h4 {
+  margin: 2px 0 1px;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.mapping-group-head small {
+  color: #666;
+  font-size: 9px;
+}
+
+.mapping-group-kind {
+  color: #0f6cbd;
+  font-size: 9px;
+  font-weight: 650;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+}
+
+.mapping-group-rows {
+  display: grid;
+}
+
+.mapping-group-row {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.5fr) minmax(110px, .55fr) minmax(150px, .8fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 14px;
+  border-top: 1px solid #f1f1f1;
+}
+
+.mapping-group-row:first-child {
+  border-top: 0;
+}
+
+.mapping-group-row b {
+  min-width: 0;
+  overflow: hidden;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mapping-group-row span {
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.mapping-group-row small {
+  color: #666;
+  font-size: 9px;
+}
+
+@media (max-width: 720px) {
+  .mapping-group-head {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .mapping-group-row {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+}
+
+/* Step 28.3 — Smart Validation Management */
+
+.quality-breakdown {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin: -2px 0 12px;
+  padding: 8px 10px;
+  border: 1px solid #f1dfad;
+  border-radius: 7px;
+  background: #fffaf0;
+  color: #6f4d00;
+  font-size: 9px;
+}
+
+.quality-breakdown b {
+  font-weight: 650;
+}
+
+.mapping-review-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 10px;
+}
+
+.mapping-review-tools > div {
+  flex: 1;
+  max-width: 520px;
+}
+
+.mapping-review-tools > span {
+  margin-left: auto;
+  color: #616161;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.mapping-group-card.validated {
+  border-color: #b9dfbd;
+}
+
+.mapping-group-card.stale {
+  border-color: #e8c26b;
+}
+
+.mapping-group-title-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.mapping-validation-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 18px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 8px;
+  font-weight: 650;
+}
+
+.mapping-validation-pill.valid {
+  color: #107c10;
+  background: #e6f4ea;
+}
+
+.mapping-validation-pill.stale {
+  color: #8a4b08;
+  background: #fff4ce;
+}
+
+.mapping-group-actions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.mapping-group-row > div {
+  min-width: 0;
+}
+
+.mapping-group-subtext {
+  display: block;
+  max-width: 420px;
+  margin-top: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mapping-group-empty {
+  padding: 16px;
+  color: #666;
+  font-size: 10px;
+  text-align: center;
+}
+
+.mapping-group-empty.standalone {
+  margin: 0 0 12px;
+  border: 1px dashed #d7d7d7;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+@media (max-width: 720px) {
+  .mapping-review-tools {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .mapping-review-tools > div {
+    max-width: none;
+  }
+
+  .mapping-review-tools > span {
+    margin-left: 0;
+  }
+
+  .mapping-group-actions {
+    width: 100%;
+  }
+}
+
+/* Step 28.3.2 — Inline Record Actions */
+
+.mapping-row-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  min-width: 92px;
+}
+
+.mapping-row-action {
+  display: inline-flex;
+  width: 28px;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+  color: #424242;
+  cursor: pointer;
+}
+
+.mapping-row-action:hover:not(:disabled) {
+  border-color: #c7e0f4;
+  background: #f3f9fd;
+  color: #0f6cbd;
+}
+
+.mapping-row-action.danger:hover:not(:disabled) {
+  border-color: #f1c1c1;
+  background: #fff4f4;
+  color: #c42b1c;
+}
+
+.mapping-row-action:disabled {
+  cursor: not-allowed;
+  opacity: .45;
+}
+
+.mapping-row-action svg {
+  width: 17px;
+  height: 17px;
+}
+
+@media (max-width: 720px) {
+  .mapping-row-actions {
+    justify-content: flex-start;
+    min-width: 0;
+    margin-top: 4px;
+  }
+}
+

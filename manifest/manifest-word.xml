@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<OfficeApp
+  xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0"
+  xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides"
+  xsi:type="TaskPaneApp">
+
+  <Id>3d07f855-bbda-4d92-91d2-69a7a925bc58</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>Mil Abbr Tools</ProviderName>
+  <DefaultLocale>en-US</DefaultLocale>
+
+  <DisplayName DefaultValue="Mil Abbr Tools" />
+  <Description DefaultValue="Convert military full forms and abbreviations directly inside Microsoft Word." />
+
+  <IconUrl DefaultValue="https://localhost:5173/icons/icon-32.png" />
+  <HighResolutionIconUrl DefaultValue="https://localhost:5173/icons/icon-80.png" />
+  <SupportUrl DefaultValue="https://localhost:5173/" />
+
+  <AppDomains>
+    <AppDomain>https://localhost:5173</AppDomain>
+  </AppDomains>
+
+  <Hosts>
+    <Host Name="Document" />
+  </Hosts>
+
+  <Requirements>
+    <Sets DefaultMinVersion="1.1">
+      <Set Name="WordApi" MinVersion="1.1" />
+    </Sets>
+  </Requirements>
+
+  <DefaultSettings>
+    <SourceLocation DefaultValue="https://localhost:5173/" />
+  </DefaultSettings>
+
+  <Permissions>ReadWriteDocument</Permissions>
+
+  <VersionOverrides
+    xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides"
+    xsi:type="VersionOverridesV1_0">
+
+    <Requirements>
+      <bt:Sets DefaultMinVersion="1.1">
+        <bt:Set Name="WordApi" MinVersion="1.1" />
+      </bt:Sets>
+    </Requirements>
+
+    <Hosts>
+      <Host xsi:type="Document">
+        <DesktopFormFactor>
+          <FunctionFile resid="Commands.Url" />
+
+          <ExtensionPoint xsi:type="PrimaryCommandSurface">
+            <OfficeTab id="TabHome">
+              <Group id="MilAbbr.Group">
+                <Label resid="MilAbbr.GroupLabel" />
+
+                <Icon>
+                  <bt:Image size="16" resid="Icon.16" />
+                  <bt:Image size="32" resid="Icon.32" />
+                  <bt:Image size="80" resid="Icon.80" />
+                </Icon>
+
+                <Control xsi:type="Button" id="MilAbbr.ShowTaskpane">
+                  <Label resid="MilAbbr.ButtonLabel" />
+
+                  <Supertip>
+                    <Title resid="MilAbbr.ButtonLabel" />
+                    <Description resid="MilAbbr.ButtonDescription" />
+                  </Supertip>
+
+                  <Icon>
+                    <bt:Image size="16" resid="Icon.16" />
+                    <bt:Image size="32" resid="Icon.32" />
+                    <bt:Image size="80" resid="Icon.80" />
+                  </Icon>
+
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>MilAbbr.Taskpane</TaskpaneId>
+                    <SourceLocation resid="Taskpane.Url" />
+                  </Action>
+                </Control>
+              </Group>
+            </OfficeTab>
+          </ExtensionPoint>
+        </DesktopFormFactor>
+      </Host>
+    </Hosts>
+
+    <Resources>
+      <bt:Images>
+        <bt:Image id="Icon.16" DefaultValue="https://localhost:5173/icons/icon-16.png" />
+        <bt:Image id="Icon.32" DefaultValue="https://localhost:5173/icons/icon-32.png" />
+        <bt:Image id="Icon.80" DefaultValue="https://localhost:5173/icons/icon-80.png" />
+      </bt:Images>
+
+      <bt:Urls>
+        <bt:Url id="Commands.Url" DefaultValue="https://localhost:5173/commands.html" />
+        <bt:Url id="Taskpane.Url" DefaultValue="https://localhost:5173/" />
+      </bt:Urls>
+
+      <bt:ShortStrings>
+        <bt:String id="MilAbbr.GroupLabel" DefaultValue="Mil Abbr Tools" />
+        <bt:String id="MilAbbr.ButtonLabel" DefaultValue="Mil Abbr Tools" />
+      </bt:ShortStrings>
+
+      <bt:LongStrings>
+        <bt:String
+          id="MilAbbr.ButtonDescription"
+          DefaultValue="Open Mil Abbr Tools to convert selected text and insert abbreviations." />
+      </bt:LongStrings>
+    </Resources>
+  </VersionOverrides>
+</OfficeApp>

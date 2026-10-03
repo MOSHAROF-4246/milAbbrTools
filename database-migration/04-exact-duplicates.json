@@ -1,0 +1,58 @@
+[
+  {
+    "full": "Artillery",
+    "abbr": "arty",
+    "count": 2,
+    "legacyIndexes": [
+      158,
+      2214
+    ],
+    "terms": [
+      "Artillery",
+      "artilleries"
+    ]
+  },
+  {
+    "full": "Engineer",
+    "abbr": "engr",
+    "count": 2,
+    "legacyIndexes": [
+      549,
+      2216
+    ],
+    "terms": [
+      "Engineer",
+      "engineers",
+      "engineered",
+      "engineering"
+    ]
+  },
+  {
+    "full": "Infantry",
+    "abbr": "inf",
+    "count": 2,
+    "legacyIndexes": [
+      786,
+      2218
+    ],
+    "terms": [
+      "Infantry"
+    ]
+  },
+  {
+    "full": "Recruit",
+    "abbr": "rect",
+    "count": 2,
+    "legacyIndexes": [
+      1262,
+      1928
+    ],
+    "terms": [
+      "Recruit",
+      "recruits",
+      "recruited",
+      "recruiting",
+      "recruitment"
+    ]
+  }
+]

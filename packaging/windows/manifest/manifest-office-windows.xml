@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<OfficeApp
+  xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0"
+  xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides"
+  xsi:type="TaskPaneApp">
+
+  <Id>3d07f855-bbda-4d92-91d2-69a7a925bc58</Id>
+  <Version>1.4.0.0</Version>
+  <ProviderName>Sainik Md. Mosharof Hossain</ProviderName>
+  <DefaultLocale>en-US</DefaultLocale>
+
+  <DisplayName DefaultValue="Mil Abbr Tools" />
+  <Description DefaultValue="Offline-first military abbreviation tools for Microsoft Word and PowerPoint." />
+
+  <IconUrl DefaultValue="https://localhost:34781/icons/icon-32.png" />
+  <HighResolutionIconUrl DefaultValue="https://localhost:34781/icons/icon-80.png" />
+  <SupportUrl DefaultValue="https://localhost:34781/" />
+
+  <AppDomains>
+    <AppDomain>https://localhost:34781</AppDomain>
+  </AppDomains>
+
+  <Hosts>
+    <Host Name="Document" />
+    <Host Name="Presentation" />
+  </Hosts>
+
+  <Requirements>
+    <Sets DefaultMinVersion="1.1">
+      <Set Name="Selection" MinVersion="1.1" />
+    </Sets>
+  </Requirements>
+
+  <DefaultSettings>
+    <SourceLocation DefaultValue="https://localhost:34781/" />
+  </DefaultSettings>
+
+  <Permissions>ReadWriteDocument</Permissions>
+
+  <VersionOverrides
+    xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides"
+    xsi:type="VersionOverridesV1_0">
+
+    <Requirements>
+      <bt:Sets DefaultMinVersion="1.1">
+        <bt:Set Name="AddinCommands" MinVersion="1.1" />
+      </bt:Sets>
+    </Requirements>
+
+    <Hosts>
+      <Host xsi:type="Document">
+        <DesktopFormFactor>
+          <FunctionFile resid="Commands.Url" />
+          <ExtensionPoint xsi:type="PrimaryCommandSurface">
+            <OfficeTab id="TabHome">
+              <Group id="MilAbbr.Word.Home.Group.v140">
+                <Label resid="MilAbbr.GroupLabel" />
+                <Icon>
+                  <bt:Image size="16" resid="Icon.16" />
+                  <bt:Image size="32" resid="Icon.32" />
+                  <bt:Image size="80" resid="Icon.80" />
+                </Icon>
+                <Control xsi:type="Button" id="MilAbbr.Word.Home.ShowTaskpane.v140">
+                  <Label resid="MilAbbr.ButtonLabel" />
+                  <Supertip>
+                    <Title resid="MilAbbr.ButtonLabel" />
+                    <Description resid="MilAbbr.ButtonDescription" />
+                  </Supertip>
+                  <Icon>
+                    <bt:Image size="16" resid="Icon.16" />
+                    <bt:Image size="32" resid="Icon.32" />
+                    <bt:Image size="80" resid="Icon.80" />
+                  </Icon>
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>MilAbbr.Word.Taskpane</TaskpaneId>
+                    <SourceLocation resid="Taskpane.Url" />
+                  </Action>
+                </Control>
+              </Group>
+            </OfficeTab>
+          </ExtensionPoint>
+        </DesktopFormFactor>
+      </Host>
+
+      <Host xsi:type="Presentation">
+        <DesktopFormFactor>
+          <FunctionFile resid="Commands.Url" />
+          <ExtensionPoint xsi:type="PrimaryCommandSurface">
+            <OfficeTab id="TabHome">
+              <Group id="MilAbbr.PowerPoint.Home.Group.v140">
+                <Label resid="MilAbbr.GroupLabel" />
+                <Icon>
+                  <bt:Image size="16" resid="Icon.16" />
+                  <bt:Image size="32" resid="Icon.32" />
+                  <bt:Image size="80" resid="Icon.80" />
+                </Icon>
+                <Control xsi:type="Button" id="MilAbbr.PowerPoint.Home.ShowTaskpane.v140">
+                  <Label resid="MilAbbr.ButtonLabel" />
+                  <Supertip>
+                    <Title resid="MilAbbr.ButtonLabel" />
+                    <Description resid="MilAbbr.ButtonDescription" />
+                  </Supertip>
+                  <Icon>
+                    <bt:Image size="16" resid="Icon.16" />
+                    <bt:Image size="32" resid="Icon.32" />
+                    <bt:Image size="80" resid="Icon.80" />
+                  </Icon>
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>MilAbbr.PowerPoint.Taskpane</TaskpaneId>
+                    <SourceLocation resid="Taskpane.Url" />
+                  </Action>
+                </Control>
+              </Group>
+            </OfficeTab>
+          </ExtensionPoint>
+        </DesktopFormFactor>
+      </Host>
+    </Hosts>
+
+    <Resources>
+      <bt:Images>
+        <bt:Image id="Icon.16" DefaultValue="https://localhost:34781/icons/icon-16.png" />
+        <bt:Image id="Icon.32" DefaultValue="https://localhost:34781/icons/icon-32.png" />
+        <bt:Image id="Icon.80" DefaultValue="https://localhost:34781/icons/icon-80.png" />
+      </bt:Images>
+
+      <bt:Urls>
+        <bt:Url id="Commands.Url" DefaultValue="https://localhost:34781/commands.html" />
+        <bt:Url id="Taskpane.Url" DefaultValue="https://localhost:34781/" />
+      </bt:Urls>
+
+      <bt:ShortStrings>
+        <bt:String id="MilAbbr.GroupLabel" DefaultValue="Mil Abbr Tools" />
+        <bt:String id="MilAbbr.ButtonLabel" DefaultValue="Mil Abbr Tools" />
+      </bt:ShortStrings>
+
+      <bt:LongStrings>
+        <bt:String
+          id="MilAbbr.ButtonDescription"
+          DefaultValue="Open Mil Abbr Tools to convert military text in Word or PowerPoint." />
+      </bt:LongStrings>
+    </Resources>
+  </VersionOverrides>
+</OfficeApp>

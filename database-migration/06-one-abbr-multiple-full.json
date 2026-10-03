@@ -1,0 +1,2029 @@
+[
+  {
+    "abbr": "accn",
+    "fullForms": [
+      "Accommodate",
+      "Accommodation"
+    ]
+  },
+  {
+    "abbr": "act",
+    "fullForms": [
+      "Action",
+      "Air Control Team"
+    ]
+  },
+  {
+    "abbr": "ATT",
+    "fullForms": [
+      "Advance Trade Training",
+      "Attach"
+    ]
+  },
+  {
+    "abbr": "AAR",
+    "fullForms": [
+      "After Action Review",
+      "Air to Air Refuelling"
+    ]
+  },
+  {
+    "abbr": "ADA",
+    "fullForms": [
+      "Air Defence Artillery",
+      "Air Defence Area",
+      "Action Data Automation",
+      "Air Defence Alert"
+    ]
+  },
+  {
+    "abbr": "ADC",
+    "fullForms": [
+      "Air Defence Commander",
+      "Air Defence Clearance",
+      "Aid-de-Camp",
+      "Army Dental Corps"
+    ]
+  },
+  {
+    "abbr": "ADP",
+    "fullForms": [
+      "Air Defence Plan",
+      "Army Doctrinal Publication"
+    ]
+  },
+  {
+    "abbr": "ALO",
+    "fullForms": [
+      "Air Liaison Officer",
+      "Air Electrical Officer"
+    ]
+  },
+  {
+    "abbr": "AOP",
+    "fullForms": [
+      "Air Operations Plan",
+      "Area of Operation"
+    ]
+  },
+  {
+    "abbr": "ASR",
+    "fullForms": [
+      "Air Surveillance Radar",
+      "Alternative Supply Route"
+    ]
+  },
+  {
+    "abbr": "ACP",
+    "fullForms": [
+      "Airspace Control Plan",
+      "Air Control Post",
+      "Allied Communications Publication"
+    ]
+  },
+  {
+    "abbr": "ATO",
+    "fullForms": [
+      "Air Tasking Order",
+      "Ammunition Technical Officer",
+      "Air Technical Officer"
+    ]
+  },
+  {
+    "abbr": "ASM",
+    "fullForms": [
+      "Air to Surface Missile",
+      "Anti-Ship Missile",
+      "Army School of Music"
+    ]
+  },
+  {
+    "abbr": "ATC",
+    "fullForms": [
+      "Air Traffic Control",
+      "Airmen Training Centre"
+    ]
+  },
+  {
+    "abbr": "ac",
+    "fullForms": [
+      "Aircraft",
+      "Armoured Corps"
+    ]
+  },
+  {
+    "abbr": "AE",
+    "fullForms": [
+      "Aircraft Establishment",
+      "Assistant Engineer",
+      "Auxiliary Effort"
+    ]
+  },
+  {
+    "abbr": "AA",
+    "fullForms": [
+      "Anti-Aircraft",
+      "Avenue of Approach"
+    ]
+  },
+  {
+    "abbr": "ATM",
+    "fullForms": [
+      "Anti-Tank Missile",
+      "Army Training Manual"
+    ]
+  },
+  {
+    "abbr": "AF",
+    "fullForms": [
+      "Armed Forces",
+      "Admiral of the Fleet",
+      "Afghanistan"
+    ]
+  },
+  {
+    "abbr": "armr",
+    "fullForms": [
+      "Armour",
+      "Armourer"
+    ]
+  },
+  {
+    "abbr": "AR",
+    "fullForms": [
+      "Army Regulations",
+      "Argentina"
+    ]
+  },
+  {
+    "abbr": "LPD",
+    "fullForms": [
+      "Assault Ship",
+      "Landing Platform Dock"
+    ]
+  },
+  {
+    "abbr": "AP",
+    "fullForms": [
+      "Authorized Proportion",
+      "Ammunition Point",
+      "Air Publication",
+      "Armed Police",
+      "Armour Piercing"
+    ]
+  },
+  {
+    "abbr": "BA",
+    "fullForms": [
+      "Bangladesh Army",
+      "Bahrain"
+    ]
+  },
+  {
+    "abbr": "BI",
+    "fullForms": [
+      "Bangladesh Infantry",
+      "Battle Inoculation"
+    ]
+  },
+  {
+    "abbr": "BN",
+    "fullForms": [
+      "Bangladesh Navy",
+      "Battalion"
+    ]
+  },
+  {
+    "abbr": "bk",
+    "fullForms": [
+      "Barrack",
+      "Bosnia and Herzegovina"
+    ]
+  },
+  {
+    "abbr": "BSM",
+    "fullForms": [
+      "Battlefield Synchronization Matrix",
+      "Battalion Sergeant Major",
+      "Battery Sergeant Major"
+    ]
+  },
+  {
+    "abbr": "BG",
+    "fullForms": [
+      "Battle Group",
+      "Bearing"
+    ]
+  },
+  {
+    "abbr": "BW",
+    "fullForms": [
+      "Biological Warfare",
+      "Botswana"
+    ]
+  },
+  {
+    "abbr": "BB",
+    "fullForms": [
+      "Bir Bikram",
+      "Baily Bridge",
+      "Battleship"
+    ]
+  },
+  {
+    "abbr": "BU",
+    "fullForms": [
+      "Bir Uttam",
+      "Brunei"
+    ]
+  },
+  {
+    "abbr": "cdt",
+    "fullForms": [
+      "Cadet",
+      "Clearance Diving Team"
+    ]
+  },
+  {
+    "abbr": "CSD",
+    "fullForms": [
+      "Canteen Stores Department",
+      "Command Commodore Superintendent Dockyard"
+    ]
+  },
+  {
+    "abbr": "cap",
+    "fullForms": [
+      "Capability",
+      "Combat Air Patrol"
+    ]
+  },
+  {
+    "abbr": "cen",
+    "fullForms": [
+      "Centralize",
+      "Centre"
+    ]
+  },
+  {
+    "abbr": "CG",
+    "fullForms": [
+      "Centre of Gravity",
+      "Guided Missile Cruiser",
+      "DR Congo"
+    ]
+  },
+  {
+    "abbr": "ch",
+    "fullForms": [
+      "Channel",
+      "Channelize",
+      "China"
+    ]
+  },
+  {
+    "abbr": "CW",
+    "fullForms": [
+      "Chemical Warfare",
+      "Conventional Warfare"
+    ]
+  },
+  {
+    "abbr": "civ",
+    "fullForms": [
+      "Civil",
+      "Civilian",
+      "Certificate Issue Voucher",
+      "Certified Issue Voucher"
+    ]
+  },
+  {
+    "abbr": "CA",
+    "fullForms": [
+      "Civil Affairs",
+      "Heavy Cruiser",
+      "Canada"
+    ]
+  },
+  {
+    "abbr": "cl",
+    "fullForms": [
+      "Class",
+      "Classify",
+      "Confinement to Lines",
+      "Civil Liaison",
+      "Light Cruiser",
+      "Chili"
+    ]
+  },
+  {
+    "abbr": "clr",
+    "fullForms": [
+      "Clear",
+      "Clearance"
+    ]
+  },
+  {
+    "abbr": "clk",
+    "fullForms": [
+      "Clerk",
+      "Clerical"
+    ]
+  },
+  {
+    "abbr": "CAS",
+    "fullForms": [
+      "Close Air Support",
+      "Casual",
+      "Casualty"
+    ]
+  },
+  {
+    "abbr": "CRS",
+    "fullForms": [
+      "Coastal Radar Station",
+      "Chief Radio Supervisor"
+    ]
+  },
+  {
+    "abbr": "comd",
+    "fullForms": [
+      "Command",
+      "Commander"
+    ]
+  },
+  {
+    "abbr": "CLF",
+    "fullForms": [
+      "Commander Landing Force",
+      "Commander Land Forces"
+    ]
+  },
+  {
+    "abbr": "CE",
+    "fullForms": [
+      "Composition Exploding",
+      "Critical Event"
+    ]
+  },
+  {
+    "abbr": "COA",
+    "fullForms": [
+      "Course of Action",
+      "Committee of Adjustment",
+      "Chief Ordnance Artificer"
+    ]
+  },
+  {
+    "abbr": "CC",
+    "fullForms": [
+      "Critical Capability",
+      "Contingent Commander",
+      "Cruiser",
+      "Compensatory Chance"
+    ]
+  },
+  {
+    "abbr": "CR",
+    "fullForms": [
+      "Critical Requirement",
+      "Casualty Return",
+      "Central Register"
+    ]
+  },
+  {
+    "abbr": "CV",
+    "fullForms": [
+      "Critical Vulnerability",
+      "Aircraft Carrier",
+      "Combat Vehicle",
+      "Command Vehicle"
+    ]
+  },
+  {
+    "abbr": "DM",
+    "fullForms": [
+      "Daily Maintenance",
+      "Disaster Management"
+    ]
+  },
+  {
+    "abbr": "DR",
+    "fullForms": [
+      "Dead Reckoning",
+      "Despatch Rider",
+      "Discrepancy Report"
+    ]
+  },
+  {
+    "abbr": "DST",
+    "fullForms": [
+      "Decision Support Template",
+      "Director of Supply and Transport"
+    ]
+  },
+  {
+    "abbr": "DC",
+    "fullForms": [
+      "Decisive Conditions",
+      "Deputy Commissioner"
+    ]
+  },
+  {
+    "abbr": "DG",
+    "fullForms": [
+      "Degaussing",
+      "Director General",
+      "Danger Good"
+    ]
+  },
+  {
+    "abbr": "dept",
+    "fullForms": [
+      "Department",
+      "Departmental"
+    ]
+  },
+  {
+    "abbr": "diff",
+    "fullForms": [
+      "Different",
+      "Difference",
+      "Differ"
+    ]
+  },
+  {
+    "abbr": "dir",
+    "fullForms": [
+      "Direct",
+      "Director"
+    ]
+  },
+  {
+    "abbr": "DS",
+    "fullForms": [
+      "Direct Support",
+      "Directing Staff",
+      "Deputy Secretary"
+    ]
+  },
+  {
+    "abbr": "disb",
+    "fullForms": [
+      "Disburse",
+      "Disbursement"
+    ]
+  },
+  {
+    "abbr": "disc",
+    "fullForms": [
+      "Discuss",
+      "Discussion"
+    ]
+  },
+  {
+    "abbr": "distr",
+    "fullForms": [
+      "Distribute",
+      "Distribution"
+    ]
+  },
+  {
+    "abbr": "div",
+    "fullForms": [
+      "Divide",
+      "Division"
+    ]
+  },
+  {
+    "abbr": "DZ",
+    "fullForms": [
+      "Drop Zone",
+      "Danger Zone"
+    ]
+  },
+  {
+    "abbr": "edn",
+    "fullForms": [
+      "Education",
+      "Educational"
+    ]
+  },
+  {
+    "abbr": "eff",
+    "fullForms": [
+      "Effect",
+      "Effective"
+    ]
+  },
+  {
+    "abbr": "EMP",
+    "fullForms": [
+      "Electro Magnetic Pulse",
+      "Employ"
+    ]
+  },
+  {
+    "abbr": "elm",
+    "fullForms": [
+      "Element",
+      "Elementary"
+    ]
+  },
+  {
+    "abbr": "emb",
+    "fullForms": [
+      "Embark",
+      "Embossing",
+      "Embarkation"
+    ]
+  },
+  {
+    "abbr": "ET",
+    "fullForms": [
+      "Equipment Table",
+      "Ethiopia"
+    ]
+  },
+  {
+    "abbr": "exp",
+    "fullForms": [
+      "Expense",
+      "Expenditure"
+    ]
+  },
+  {
+    "abbr": "expl",
+    "fullForms": [
+      "Explode",
+      "Explosion",
+      "Explosive"
+    ]
+  },
+  {
+    "abbr": "ext",
+    "fullForms": [
+      "Extend",
+      "Extension",
+      "Extended"
+    ]
+  },
+  {
+    "abbr": "FIS",
+    "fullForms": [
+      "Field Intelligence Service",
+      "Flight Information Service",
+      "Flying Instructor's School",
+      "Flying Instructor School"
+    ]
+  },
+  {
+    "abbr": "FTX",
+    "fullForms": [
+      "Field Training Exercise",
+      "Formation Training Exercise"
+    ]
+  },
+  {
+    "abbr": "FR",
+    "fullForms": [
+      "Fighter Reconnaissance",
+      "France"
+    ]
+  },
+  {
+    "abbr": "ftg",
+    "fullForms": [
+      "Fight",
+      "Fighting"
+    ]
+  },
+  {
+    "abbr": "FCS",
+    "fullForms": [
+      "Fire Control System",
+      "Flight Control System"
+    ]
+  },
+  {
+    "abbr": "FW",
+    "fullForms": [
+      "Fixed Wing",
+      "Fresh Water"
+    ]
+  },
+  {
+    "abbr": "ft",
+    "fullForms": [
+      "Foot",
+      "Feet"
+    ]
+  },
+  {
+    "abbr": "FOD",
+    "fullForms": [
+      "Forward Ordnance Depot",
+      "Foreign Object Detection"
+    ]
+  },
+  {
+    "abbr": "FF",
+    "fullForms": [
+      "Frigate",
+      "Freedom Fighter",
+      "Field Firing"
+    ]
+  },
+  {
+    "abbr": "GE",
+    "fullForms": [
+      "Garrison Engineer",
+      "German Federal Republic"
+    ]
+  },
+  {
+    "abbr": "GD",
+    "fullForms": [
+      "General Duties",
+      "Guard",
+      "Guarding"
+    ]
+  },
+  {
+    "abbr": "gen",
+    "fullForms": [
+      "Generalize",
+      "General"
+    ]
+  },
+  {
+    "abbr": "GM",
+    "fullForms": [
+      "Guided Missile",
+      "Germany"
+    ]
+  },
+  {
+    "abbr": "GC",
+    "fullForms": [
+      "Gun Controller",
+      "Gentleman Cadet"
+    ]
+  },
+  {
+    "abbr": "hy",
+    "fullForms": [
+      "Heavy",
+      "Heavily"
+    ]
+  },
+  {
+    "abbr": "ht",
+    "fullForms": [
+      "Height",
+      "High Tension"
+    ]
+  },
+  {
+    "abbr": "HW",
+    "fullForms": [
+      "High Water",
+      "Hybrid Warfare"
+    ]
+  },
+  {
+    "abbr": "HADR",
+    "fullForms": [
+      "Humanitarian Assistance and Disaster Relief",
+      "Humanitarian Assistance and Disaster Response"
+    ]
+  },
+  {
+    "abbr": "ID",
+    "fullForms": [
+      "Identity Card",
+      "Indonesia"
+    ]
+  },
+  {
+    "abbr": "imp",
+    "fullForms": [
+      "Important",
+      "Importance"
+    ]
+  },
+  {
+    "abbr": "impv",
+    "fullForms": [
+      "Improve",
+      "Improved",
+      "Improving"
+    ]
+  },
+  {
+    "abbr": "incr",
+    "fullForms": [
+      "Increase",
+      "Increment"
+    ]
+  },
+  {
+    "abbr": "indl",
+    "fullForms": [
+      "Individual",
+      "Individuality"
+    ]
+  },
+  {
+    "abbr": "info",
+    "fullForms": [
+      "Inform",
+      "Information"
+    ]
+  },
+  {
+    "abbr": "IT",
+    "fullForms": [
+      "Information Technology",
+      "Italy"
+    ]
+  },
+  {
+    "abbr": "IR",
+    "fullForms": [
+      "Infra-Red",
+      "Iran"
+    ]
+  },
+  {
+    "abbr": "KE",
+    "fullForms": [
+      "Kinetic Energy",
+      "Kenya"
+    ]
+  },
+  {
+    "abbr": "LA",
+    "fullForms": [
+      "Landing Area",
+      "Laos"
+    ]
+  },
+  {
+    "abbr": "LS",
+    "fullForms": [
+      "Landing Site",
+      "Leading Seaman"
+    ]
+  },
+  {
+    "abbr": "lat",
+    "fullForms": [
+      "Latitude",
+      "Latitudinal"
+    ]
+  },
+  {
+    "abbr": "LOA",
+    "fullForms": [
+      "Letter of Assist",
+      "Letter of Acceptance"
+    ]
+  },
+  {
+    "abbr": "LOI",
+    "fullForms": [
+      "Letter of Intent",
+      "Letter of Interest"
+    ]
+  },
+  {
+    "abbr": "LOR",
+    "fullForms": [
+      "Letter of Request",
+      "Lorry"
+    ]
+  },
+  {
+    "abbr": "LW",
+    "fullForms": [
+      "Liberation War",
+      "Low Water"
+    ]
+  },
+  {
+    "abbr": "log",
+    "fullForms": [
+      "Logistics",
+      "Logistical"
+    ]
+  },
+  {
+    "abbr": "LT",
+    "fullForms": [
+      "Low Tension",
+      "Lieutenant"
+    ]
+  },
+  {
+    "abbr": "MOB",
+    "fullForms": [
+      "Main Operating Base",
+      "Mobile",
+      "Mobilize"
+    ]
+  },
+  {
+    "abbr": "MA",
+    "fullForms": [
+      "Maintenance Area",
+      "Military Assistant",
+      "Military Attache",
+      "Medical Assistant"
+    ]
+  },
+  {
+    "abbr": "MU",
+    "fullForms": [
+      "Maintenance Unit",
+      "Oman"
+    ]
+  },
+  {
+    "abbr": "maj",
+    "fullForms": [
+      "Majority",
+      "Major"
+    ]
+  },
+  {
+    "abbr": "MR",
+    "fullForms": [
+      "Map Reading",
+      "Medium Range",
+      "Multi-Role"
+    ]
+  },
+  {
+    "abbr": "max",
+    "fullForms": [
+      "Maximum",
+      "Maximize"
+    ]
+  },
+  {
+    "abbr": "MSL",
+    "fullForms": [
+      "Mean Sea Level",
+      "Missile"
+    ]
+  },
+  {
+    "abbr": "MI",
+    "fullForms": [
+      "Medical Inspection",
+      "Military Intelligence"
+    ]
+  },
+  {
+    "abbr": "MOU",
+    "fullForms": [
+      "Memorandum of Understanding",
+      "Mobile Observer Unit"
+    ]
+  },
+  {
+    "abbr": "MO",
+    "fullForms": [
+      "Military Operations",
+      "Morocco"
+    ]
+  },
+  {
+    "abbr": "MOD",
+    "fullForms": [
+      "Ministry of Defence",
+      "Modify",
+      "Modality"
+    ]
+  },
+  {
+    "abbr": "MET",
+    "fullForms": [
+      "Mission Essential Task",
+      "Meteorology",
+      "Meteorological",
+      "Meteorologist"
+    ]
+  },
+  {
+    "abbr": "MOT",
+    "fullForms": [
+      "Mission Oriented Training",
+      "Mission Oriented Task"
+    ]
+  },
+  {
+    "abbr": "ML",
+    "fullForms": [
+      "Motor Launch",
+      "Mali"
+    ]
+  },
+  {
+    "abbr": "mt",
+    "fullForms": [
+      "Mount",
+      "Mechanical Transport",
+      "Motor Transport",
+      "Mounting",
+      "Mounted"
+    ]
+  },
+  {
+    "abbr": "MW",
+    "fullForms": [
+      "Mountain Warfare",
+      "Mine Warfare"
+    ]
+  },
+  {
+    "abbr": "MV",
+    "fullForms": [
+      "Muzzle Velocity",
+      "Maldives"
+    ]
+  },
+  {
+    "abbr": "NAV",
+    "fullForms": [
+      "Naval Aviation",
+      "Navigate"
+    ]
+  },
+  {
+    "abbr": "NI",
+    "fullForms": [
+      "Navy Instructions",
+      "Night",
+      "Nightly"
+    ]
+  },
+  {
+    "abbr": "NDB",
+    "fullForms": [
+      "Non Directional Beacon",
+      "Nuclear Depth Bomb"
+    ]
+  },
+  {
+    "abbr": "no",
+    "fullForms": [
+      "Number",
+      "Norway"
+    ]
+  },
+  {
+    "abbr": "OP",
+    "fullForms": [
+      "Observation Post",
+      "Operate"
+    ]
+  },
+  {
+    "abbr": "orig",
+    "fullForms": [
+      "Originate",
+      "Original"
+    ]
+  },
+  {
+    "abbr": "OHP",
+    "fullForms": [
+      "Over Head Protection/Projector",
+      "Over Head Protector",
+      "Over Head Projection"
+    ]
+  },
+  {
+    "abbr": "PC",
+    "fullForms": [
+      "Patrol Craft",
+      "Personal Computer"
+    ]
+  },
+  {
+    "abbr": "PCS",
+    "fullForms": [
+      "Patrol Craft Squadron",
+      "Position, Course and Speed"
+    ]
+  },
+  {
+    "abbr": "pd",
+    "fullForms": [
+      "Period",
+      "Periodical"
+    ]
+  },
+  {
+    "abbr": "PA",
+    "fullForms": [
+      "Personal Assistant",
+      "Public Address",
+      "Public Affairs",
+      "Personnel Administration"
+    ]
+  },
+  {
+    "abbr": "PF",
+    "fullForms": [
+      "Personal File",
+      "Protective Fire"
+    ]
+  },
+  {
+    "abbr": "PS",
+    "fullForms": [
+      "Personnel Service",
+      "Private Secretary",
+      "Palestine"
+    ]
+  },
+  {
+    "abbr": "PT",
+    "fullForms": [
+      "Physical Training",
+      "Point"
+    ]
+  },
+  {
+    "abbr": "PE",
+    "fullForms": [
+      "Plastic Explosive",
+      "Promotion Exam"
+    ]
+  },
+  {
+    "abbr": "poss",
+    "fullForms": [
+      "Possible",
+      "Possibility"
+    ]
+  },
+  {
+    "abbr": "pres",
+    "fullForms": [
+      "Present",
+      "Presentation"
+    ]
+  },
+  {
+    "abbr": "PSO",
+    "fullForms": [
+      "Principal Staff Officer",
+      "Peace Support Operation"
+    ]
+  },
+  {
+    "abbr": "qual",
+    "fullForms": [
+      "Qualify",
+      "Qualified",
+      "Qualification"
+    ]
+  },
+  {
+    "abbr": "QRF",
+    "fullForms": [
+      "Quick Reaction Force",
+      "Quick Response Force"
+    ]
+  },
+  {
+    "abbr": "rcv",
+    "fullForms": [
+      "Receive",
+      "Received"
+    ]
+  },
+  {
+    "abbr": "RAP",
+    "fullForms": [
+      "Recognised Air Picture",
+      "Regimental Aid Post"
+    ]
+  },
+  {
+    "abbr": "Ref(s)",
+    "fullForms": [
+      "Refer",
+      "Reference"
+    ]
+  },
+  {
+    "abbr": "regt",
+    "fullForms": [
+      "Regiment",
+      "Regimental"
+    ]
+  },
+  {
+    "abbr": "repl",
+    "fullForms": [
+      "Replace",
+      "Replacement"
+    ]
+  },
+  {
+    "abbr": "restd",
+    "fullForms": [
+      "Restricted",
+      "Restriction"
+    ]
+  },
+  {
+    "abbr": "resp",
+    "fullForms": [
+      "Responsible",
+      "Responsibility"
+    ]
+  },
+  {
+    "abbr": "RPG",
+    "fullForms": [
+      "Rocket Propelled Grenade",
+      "Rounds per gun"
+    ]
+  },
+  {
+    "abbr": "SEP",
+    "fullForms": [
+      "Sea Exercise Programme",
+      "Sepoy"
+    ]
+  },
+  {
+    "abbr": "SL",
+    "fullForms": [
+      "Search Light",
+      "Start Line"
+    ]
+  },
+  {
+    "abbr": "sectt",
+    "fullForms": [
+      "Secretariate",
+      "Secretarial"
+    ]
+  },
+  {
+    "abbr": "SHQ",
+    "fullForms": [
+      "Sector Headquarters",
+      "Squadron Headquarters"
+    ]
+  },
+  {
+    "abbr": "sr",
+    "fullForms": [
+      "Senior",
+      "Seniority"
+    ]
+  },
+  {
+    "abbr": "ser",
+    "fullForms": [
+      "Serial",
+      "Serially"
+    ]
+  },
+  {
+    "abbr": "S/VTOL",
+    "fullForms": [
+      "Short Take-off and Landing",
+      "Vertical Take-off and Landing"
+    ]
+  },
+  {
+    "abbr": "sim",
+    "fullForms": [
+      "Simulate",
+      "Simulator"
+    ]
+  },
+  {
+    "abbr": "sldr",
+    "fullForms": [
+      "Soldier",
+      "Soldierly"
+    ]
+  },
+  {
+    "abbr": "SAO",
+    "fullForms": [
+      "Special Air Operation",
+      "Senior Administrative Officer"
+    ]
+  },
+  {
+    "abbr": "SOA",
+    "fullForms": [
+      "Speed of Advance",
+      "Submarine Operating Area"
+    ]
+  },
+  {
+    "abbr": "SO",
+    "fullForms": [
+      "Staff Officer",
+      "Section Officer"
+    ]
+  },
+  {
+    "abbr": "sta",
+    "fullForms": [
+      "Station",
+      "Surveillance and Target Acquisition"
+    ]
+  },
+  {
+    "abbr": "strat",
+    "fullForms": [
+      "Strategic",
+      "Strategy"
+    ]
+  },
+  {
+    "abbr": "sug",
+    "fullForms": [
+      "Suggest",
+      "Suggestion"
+    ]
+  },
+  {
+    "abbr": "ST",
+    "fullForms": [
+      "Summer Training",
+      "Supply and Transport"
+    ]
+  },
+  {
+    "abbr": "spv",
+    "fullForms": [
+      "Supervise",
+      "Supervision"
+    ]
+  },
+  {
+    "abbr": "sp",
+    "fullForms": [
+      "Support",
+      "Supporting",
+      "Supported"
+    ]
+  },
+  {
+    "abbr": "SW",
+    "fullForms": [
+      "Surface Warfare",
+      "Switch"
+    ]
+  },
+  {
+    "abbr": "surv",
+    "fullForms": [
+      "Surveil",
+      "Surveillance"
+    ]
+  },
+  {
+    "abbr": "tac",
+    "fullForms": [
+      "Tactic",
+      "Tactical"
+    ]
+  },
+  {
+    "abbr": "TD",
+    "fullForms": [
+      "Tactical Doctrine",
+      "Tutorial Discussion",
+      "Chad"
+    ]
+  },
+  {
+    "abbr": "Tk",
+    "fullForms": [
+      "Taka",
+      "Tank"
+    ]
+  },
+  {
+    "abbr": "tfc",
+    "fullForms": [
+      "Traffic",
+      "Trafficability"
+    ]
+  },
+  {
+    "abbr": "TOT",
+    "fullForms": [
+      "Transfer of Technology",
+      "Time on Target"
+    ]
+  },
+  {
+    "abbr": "tpt",
+    "fullForms": [
+      "Transport",
+      "Transported",
+      "Transporting"
+    ]
+  },
+  {
+    "abbr": "trig",
+    "fullForms": [
+      "Trigonometrically",
+      "Trigonometry"
+    ]
+  },
+  {
+    "abbr": "UAS",
+    "fullForms": [
+      "Unarmed Aerial System",
+      "Unmanned Aerial System"
+    ]
+  },
+  {
+    "abbr": "veh",
+    "fullForms": [
+      "Vehicle",
+      "Vehicular"
+    ]
+  },
+  {
+    "abbr": "V/STOL",
+    "fullForms": [
+      "Vertical Take-off and Landing",
+      "Short Take-off and Landing"
+    ]
+  },
+  {
+    "abbr": "vis",
+    "fullForms": [
+      "Visible",
+      "Visibility",
+      "Visual"
+    ]
+  },
+  {
+    "abbr": "WL",
+    "fullForms": [
+      "Wagon Line",
+      "Water Line"
+    ]
+  },
+  {
+    "abbr": "WG",
+    "fullForms": [
+      "War Game",
+      "Wing"
+    ]
+  },
+  {
+    "abbr": "wpn",
+    "fullForms": [
+      "Weapon",
+      "Weaponry"
+    ]
+  },
+  {
+    "abbr": "wt",
+    "fullForms": [
+      "Weight",
+      "Weightage"
+    ]
+  },
+  {
+    "abbr": "yr",
+    "fullForms": [
+      "Year",
+      "Yearly"
+    ]
+  },
+  {
+    "abbr": "AB",
+    "fullForms": [
+      "Airborne",
+      "After Burner",
+      "Able Seaman"
+    ]
+  },
+  {
+    "abbr": "AD",
+    "fullForms": [
+      "Air Defence",
+      "Air Despatch"
+    ]
+  },
+  {
+    "abbr": "ADS",
+    "fullForms": [
+      "Advanced Dressing Station",
+      "Air Despatch Service"
+    ]
+  },
+  {
+    "abbr": "AGL",
+    "fullForms": [
+      "Above Ground Level",
+      "Automatic Grenade Launcher"
+    ]
+  },
+  {
+    "abbr": "AI",
+    "fullForms": [
+      "Air Intelligence",
+      "Air Interception",
+      "Air Interdiction",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "abbr": "AIB",
+    "fullForms": [
+      "Army Instruction Bangladesh",
+      "Air Investigation Board"
+    ]
+  },
+  {
+    "abbr": "a/m",
+    "fullForms": [
+      "Above mentioned",
+      "Aforementioned"
+    ]
+  },
+  {
+    "abbr": "AM",
+    "fullForms": [
+      "Amplitude Modulated",
+      "Amplitude Modulation"
+    ]
+  },
+  {
+    "abbr": "AMA",
+    "fullForms": [
+      "Army Maintenance Area",
+      "Airhead Maintenance Area"
+    ]
+  },
+  {
+    "abbr": "AOBC",
+    "fullForms": [
+      "Armoured Officers Basic Course",
+      "Artillery Officers Basic Course"
+    ]
+  },
+  {
+    "abbr": "AOR",
+    "fullForms": [
+      "Area of Responsibility",
+      "Aircraft Occurrence Report"
+    ]
+  },
+  {
+    "abbr": "appr",
+    "fullForms": [
+      "Appropriate",
+      "Appropriation",
+      "Apprentice"
+    ]
+  },
+  {
+    "abbr": "AT",
+    "fullForms": [
+      "Animal Transport",
+      "Air Transport",
+      "Austria"
+    ]
+  },
+  {
+    "abbr": "ATD",
+    "fullForms": [
+      "Actual Time of Departure",
+      "Army Training Directive"
+    ]
+  },
+  {
+    "abbr": "ATI",
+    "fullForms": [
+      "Army Training Instruction",
+      "Annual Technical Inspection",
+      "Airmen Training Institute"
+    ]
+  },
+  {
+    "abbr": "auto",
+    "fullForms": [
+      "Automatic",
+      "Automation"
+    ]
+  },
+  {
+    "abbr": "aval",
+    "fullForms": [
+      "Available",
+      "Availability"
+    ]
+  },
+  {
+    "abbr": "BAA",
+    "fullForms": [
+      "Brigade Administrative Area",
+      "Bangladesh Army Act"
+    ]
+  },
+  {
+    "abbr": "BCC",
+    "fullForms": [
+      "Basic Commando Course",
+      "Basic Conversion Course"
+    ]
+  },
+  {
+    "abbr": "BD",
+    "fullForms": [
+      "Bomb Disposal",
+      "Battle Dress",
+      "Bangladesh"
+    ]
+  },
+  {
+    "abbr": "BL",
+    "fullForms": [
+      "Bill of Landing",
+      "Bomb Line"
+    ]
+  },
+  {
+    "abbr": "BR",
+    "fullForms": [
+      "Book of Reference",
+      "Bangladesh Railway",
+      "Bridge",
+      "Branch",
+      "Brazil"
+    ]
+  },
+  {
+    "abbr": "bldg",
+    "fullForms": [
+      "Building",
+      "Build"
+    ]
+  },
+  {
+    "abbr": "CB",
+    "fullForms": [
+      "Counter Bombardment",
+      "Charge Book",
+      "Circuit Breaker",
+      "Cambodia"
+    ]
+  },
+  {
+    "abbr": "CCP",
+    "fullForms": [
+      "Casualty Collection Point",
+      "Casualty Collection Post"
+    ]
+  },
+  {
+    "abbr": "CI",
+    "fullForms": [
+      "Chief Instructor",
+      "Counter Insurgency",
+      "Côte d'Ivoire"
+    ]
+  },
+  {
+    "abbr": "clo",
+    "fullForms": [
+      "Clothe",
+      "Cloth"
+    ]
+  },
+  {
+    "abbr": "Comm",
+    "fullForms": [
+      "Communicate",
+      "Communication"
+    ]
+  },
+  {
+    "abbr": "CP",
+    "fullForms": [
+      "Command Post",
+      "Critical Point"
+    ]
+  },
+  {
+    "abbr": "CRV",
+    "fullForms": [
+      "Certificate Receipt Voucher",
+      "Certified Receipt Voucher"
+    ]
+  },
+  {
+    "abbr": "crypto",
+    "fullForms": [
+      "Cryptographer",
+      "Cryptography"
+    ]
+  },
+  {
+    "abbr": "CS",
+    "fullForms": [
+      "Call sign",
+      "Commando Ship"
+    ]
+  },
+  {
+    "abbr": "CT",
+    "fullForms": [
+      "Covering Troops",
+      "Currency Training",
+      "Counter Terrorism"
+    ]
+  },
+  {
+    "abbr": "DA",
+    "fullForms": [
+      "Defence Attache",
+      "Drafting Authority",
+      "Distributing Authority",
+      "Daily Allowance",
+      "Denmark"
+    ]
+  },
+  {
+    "abbr": "def",
+    "fullForms": [
+      "Defend",
+      "Defense"
+    ]
+  },
+  {
+    "abbr": "dep",
+    "fullForms": [
+      "Depot",
+      "Depart"
+    ]
+  },
+  {
+    "abbr": "DF",
+    "fullForms": [
+      "Defensive Fire",
+      "Direction Finding"
+    ]
+  },
+  {
+    "abbr": "dfc",
+    "fullForms": [
+      "Deficiency",
+      "Deficient"
+    ]
+  },
+  {
+    "abbr": "DH",
+    "fullForms": [
+      "Decision Height",
+      "Direct Hit"
+    ]
+  },
+  {
+    "abbr": "DMA",
+    "fullForms": [
+      "Daily Maintenance Allowance",
+      "Daily Messing Allowance",
+      "Divisional Maintenance Area"
+    ]
+  },
+  {
+    "abbr": "DP",
+    "fullForms": [
+      "Distribution Point",
+      "Delivery Point",
+      "Dumping Point",
+      "Decision Point"
+    ]
+  },
+  {
+    "abbr": "dvr",
+    "fullForms": [
+      "Driver",
+      "Driving"
+    ]
+  },
+  {
+    "abbr": "ECR",
+    "fullForms": [
+      "Emergency Cash Requisition",
+      "Enemy Contact Report",
+      "Engine Control Room"
+    ]
+  },
+  {
+    "abbr": "elec",
+    "fullForms": [
+      "Electric",
+      "Electrical",
+      "Electrician",
+      "Electricity",
+      "Electronic"
+    ]
+  },
+  {
+    "abbr": "EW",
+    "fullForms": [
+      "Early Warning",
+      "Electronic Warfare"
+    ]
+  },
+  {
+    "abbr": "EWCS",
+    "fullForms": [
+      "Electronic Warfare Control Ship",
+      "Electronic Warfare Control Station"
+    ]
+  },
+  {
+    "abbr": "F",
+    "fullForms": [
+      "Fighter",
+      "Fleet"
+    ]
+  },
+  {
+    "abbr": "FB",
+    "fullForms": [
+      "Firm Base",
+      "Fighter Bomber",
+      "Fire Base"
+    ]
+  },
+  {
+    "abbr": "FC",
+    "fullForms": [
+      "Fighter Control",
+      "Fighter Controller",
+      "Finance Controller",
+      "Field Craft"
+    ]
+  },
+  {
+    "abbr": "FFR",
+    "fullForms": [
+      "Fire Flight Rocket",
+      "Free Flight Rocket",
+      "Fitted for Radio"
+    ]
+  },
+  {
+    "abbr": "FI",
+    "fullForms": [
+      "Fitness Inspection",
+      "Fleet Instruction"
+    ]
+  },
+  {
+    "abbr": "FIR",
+    "fullForms": [
+      "Flight Information Region",
+      "Friendly Information Requirement"
+    ]
+  },
+  {
+    "abbr": "FM",
+    "fullForms": [
+      "Frequency Modulated",
+      "Frequency Modulation",
+      "Field Marshal"
+    ]
+  },
+  {
+    "abbr": "freq",
+    "fullForms": [
+      "Frequent",
+      "Frequency"
+    ]
+  },
+  {
+    "abbr": "FS",
+    "fullForms": [
+      "Field Security",
+      "Field Service"
+    ]
+  },
+  {
+    "abbr": "GA",
+    "fullForms": [
+      "Ground Attack",
+      "General Alert"
+    ]
+  },
+  {
+    "abbr": "GAP",
+    "fullForms": [
+      "General Air Picture",
+      "General Air Plot"
+    ]
+  },
+  {
+    "abbr": "GDP",
+    "fullForms": [
+      "General Deployment Plan",
+      "Gun Direction Platform"
+    ]
+  },
+  {
+    "abbr": "GW",
+    "fullForms": [
+      "Guerrilla Warfare",
+      "Guided Weapon"
+    ]
+  },
+  {
+    "abbr": "mag",
+    "fullForms": [
+      "Magazine",
+      "Magnetize"
+    ]
+  },
+  {
+    "abbr": "ME",
+    "fullForms": [
+      "Main Effort",
+      "Map Exercise"
+    ]
+  },
+  {
+    "abbr": "MCU",
+    "fullForms": [
+      "Master Control Unit",
+      "Mixer Control Unit"
+    ]
+  },
+  {
+    "abbr": "mat",
+    "fullForms": [
+      "Material",
+      "Materiel"
+    ]
+  },
+  {
+    "abbr": "med",
+    "fullForms": [
+      "Medical",
+      "Medicine",
+      "Medium"
+    ]
+  },
+  {
+    "abbr": "MRS",
+    "fullForms": [
+      "Medium Range System",
+      "Master Radar Station"
+    ]
+  },
+  {
+    "abbr": "MS",
+    "fullForms": [
+      "Mine Sweeper",
+      "Mile Stone"
+    ]
+  },
+  {
+    "abbr": "min",
+    "fullForms": [
+      "Minute",
+      "Minimum",
+      "Minimize"
+    ]
+  },
+  {
+    "abbr": "MFC",
+    "fullForms": [
+      "Mobile Fire Controller",
+      "Mortar Fire Controller"
+    ]
+  },
+  {
+    "abbr": "MC",
+    "fullForms": [
+      "Motor Cycle",
+      "Movement Control",
+      "Mobility Corridor"
+    ]
+  },
+  {
+    "abbr": "obj",
+    "fullForms": [
+      "Object",
+      "Objective"
+    ]
+  },
+  {
+    "abbr": "OCU",
+    "fullForms": [
+      "Operational Control Unit",
+      "Operational Conversion Unit"
+    ]
+  },
+  {
+    "abbr": "OHR",
+    "fullForms": [
+      "Over the Horizon Radar",
+      "Operational Hazard Report"
+    ]
+  },
+  {
+    "abbr": "OT",
+    "fullForms": [
+      "Observer Target",
+      "Operation Theatre"
+    ]
+  },
+  {
+    "abbr": "OTP",
+    "fullForms": [
+      "One Time Process",
+      "One Time Pad"
+    ]
+  },
+  {
+    "abbr": "para",
+    "fullForms": [
+      "Paragraph",
+      "Parachute",
+      "Paratrooper"
+    ]
+  },
+  {
+    "abbr": "pers",
+    "fullForms": [
+      "Personal",
+      "Personnel"
+    ]
+  },
+  {
+    "abbr": "PI",
+    "fullForms": [
+      "Photographic Interpretation",
+      "Photographic Interpreter"
+    ]
+  },
+  {
+    "abbr": "AG",
+    "fullForms": [
+      "Adjutant General",
+      "Algeria"
+    ]
+  },
+  {
+    "abbr": "BQMS",
+    "fullForms": [
+      "Battalion Quarter Master Sergeant",
+      "Battery Quarter Master Sergeant"
+    ]
+  },
+  {
+    "abbr": "BLO",
+    "fullForms": [
+      "Base Electrical Officer",
+      "Base Legal Officer"
+    ]
+  },
+  {
+    "abbr": "BSO",
+    "fullForms": [
+      "Base Supply Officer",
+      "Base Security Officer"
+    ]
+  },
+  {
+    "abbr": "AO",
+    "fullForms": [
+      "Administrative Officer",
+      "Angola"
+    ]
+  },
+  {
+    "abbr": "AS",
+    "fullForms": [
+      "Assistant Secretary",
+      "Australia"
+    ]
+  }
+]

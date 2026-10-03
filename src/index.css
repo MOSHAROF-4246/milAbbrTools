@@ -1,0 +1,59 @@
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  min-width: 280px;
+  height: 100%;
+  min-height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family:
+    "Segoe UI Variable Text",
+    "Segoe UI",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  background: var(--colorNeutralBackground3);
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.34);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@media (min-width: 600px) {
+  #root {
+    display: grid;
+    place-items: center;
+    padding: 18px;
+  }
+
+  .app-shell {
+    width: 390px;
+    height: min(760px, calc(100vh - 36px));
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow16);
+  }
+}

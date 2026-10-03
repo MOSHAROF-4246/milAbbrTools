@@ -1,0 +1,150 @@
+#!/bin/bash
+set -euo pipefail
+
+ADDIN_ID="3d07f855-bbda-4d92-91d2-69a7a925bc58"
+DAEMON_ID="com.milabbr.tools.runtime"
+
+APP_DIR="/Library/Application Support/MilAbbrTools"
+DATA_DIR="$APP_DIR/data"
+WEB_DIR="$APP_DIR/web"
+RUNTIME_DIR="$APP_DIR/runtime"
+RUNTIME="$APP_DIR/milabbr-runtime"
+SOURCE_MANIFEST="$APP_DIR/manifest/manifest-office.xml"
+
+PLIST="/Library/LaunchDaemons/$DAEMON_ID.plist"
+LOG_DIR="/Library/Logs/MilAbbrTools"
+
+is_milabbr_manifest() {
+  local file="$1"
+  [ -f "$file" ] || return 1
+  grep -Fq "<Id>$ADDIN_ID</Id>" "$file" 2>/dev/null && return 0
+  grep -Fq 'DefaultValue="Mil Abbr Tools"' "$file" 2>/dev/null && return 0
+  return 1
+}
+
+install_manifest_for_user() {
+  local username="$1"
+  local user_group="$2"
+  local wef="$3"
+  local target="$wef/manifest-office.xml"
+  local file
+
+  mkdir -p "$wef"
+
+  while IFS= read -r -d '' file; do
+    if [ "$file" = "$target" ]; then
+      continue
+    fi
+    if is_milabbr_manifest "$file"; then
+      rm -f "$file"
+    fi
+  done < <(find "$wef" -maxdepth 1 -type f \( -name "*.xml" -o -name "*.manifest" \) -print0 2>/dev/null)
+
+  cp "$SOURCE_MANIFEST" "$target"
+  chown "$username:$user_group" "$target"
+  chmod 644 "$target"
+}
+
+mkdir -p "$DATA_DIR" "$LOG_DIR"
+
+case "$(uname -m)" in
+  arm64)
+    cp "$RUNTIME_DIR/macos-arm64/milabbr-runtime" "$RUNTIME"
+    ;;
+  x86_64)
+    cp "$RUNTIME_DIR/macos-amd64/milabbr-runtime" "$RUNTIME"
+    ;;
+  *)
+    echo "Mil Abbr: unsupported Mac architecture: $(uname -m)" >&2
+    exit 1
+    ;;
+esac
+
+chmod 755 "$RUNTIME"
+rm -rf "$RUNTIME_DIR"
+
+# Runtime 26.4.0 generates/renews TLS files and, because this package script
+# runs as root, also verifies/repairs the exact Mil Abbr CA in System.keychain.
+"$RUNTIME" --init-cert --data-dir "$DATA_DIR"
+
+CA_CERT="$DATA_DIR/certs/milabbr-local-ca.crt"
+if [ ! -f "$CA_CERT" ]; then
+  echo "Mil Abbr: local CA certificate was not generated." >&2
+  exit 1
+fi
+
+cat > "$PLIST" <<PLIST
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>$DAEMON_ID</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>$RUNTIME</string>
+    <string>--serve</string>
+    <string>--data-dir</string>
+    <string>$DATA_DIR</string>
+    <string>--web-dir</string>
+    <string>$WEB_DIR</string>
+    <string>--port</string>
+    <string>34781</string>
+  </array>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>KeepAlive</key>
+  <true/>
+
+  <key>ThrottleInterval</key>
+  <integer>5</integer>
+
+  <key>StandardOutPath</key>
+  <string>$LOG_DIR/runtime.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>$LOG_DIR/runtime-error.log</string>
+</dict>
+</plist>
+PLIST
+
+chown root:wheel "$PLIST"
+chmod 644 "$PLIST"
+
+launchctl bootout system "$PLIST" >/dev/null 2>&1 || true
+launchctl bootstrap system "$PLIST"
+launchctl kickstart -k "system/$DAEMON_ID" >/dev/null 2>&1 || true
+
+# Install the same stable manifest for Word and PowerPoint for the interactive user.
+# Normal installation deliberately does NOT wipe broad Office caches.
+console_user="$(stat -f "%Su" /dev/console 2>/dev/null || true)"
+
+if [ -n "$console_user" ] && [ "$console_user" != "root" ] && [ "$console_user" != "loginwindow" ]; then
+  user_home="$(dscl . -read "/Users/$console_user" NFSHomeDirectory 2>/dev/null | awk '{print $2}')"
+  user_group="$(id -gn "$console_user")"
+
+  if [ -n "$user_home" ]; then
+    WORD_WEF="$user_home/Library/Containers/com.microsoft.Word/Data/Documents/wef"
+    PPT_WEF="$user_home/Library/Containers/com.microsoft.Powerpoint/Data/Documents/wef"
+
+    install_manifest_for_user "$console_user" "$user_group" "$WORD_WEF"
+    install_manifest_for_user "$console_user" "$user_group" "$PPT_WEF"
+  fi
+fi
+
+# Health check. Package installation remains successful if Office needs a few
+# extra seconds; diagnostics are available in /Library/Logs/MilAbbrTools.
+for i in {1..40}; do
+  if /usr/bin/curl --silent --fail --insecure "https://localhost:34781/health" >/dev/null 2>&1; then
+    exit 0
+  fi
+  sleep 0.25
+done
+
+echo "Mil Abbr warning: runtime did not answer the health check yet." >&2
+echo "Check /Library/Logs/MilAbbrTools/runtime-error.log if the task pane does not open." >&2
+exit 0

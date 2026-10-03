@@ -1,0 +1,88 @@
+/* Mil Abbr Admin — Modal Scroll Fix
+   Append this block to the END of src/admin.css.
+   It keeps the dialog inside the viewport, fixes header/footer,
+   and scrolls only the form body when needed. */
+
+.editor-backdrop {
+  overflow: hidden;
+  padding: 18px;
+}
+
+.editor-dialog {
+  width: min(540px, calc(100vw - 36px));
+  max-height: calc(100vh - 36px);
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  overflow: hidden;
+}
+
+.editor-head {
+  position: relative;
+  z-index: 2;
+  background: #fff;
+}
+
+.editor-body {
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding-right: 12px;
+}
+
+.editor-footer {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 auto;
+  background: #fafafa;
+}
+
+/* Make long forms feel better on smaller laptop displays */
+@media (max-height: 760px) {
+  .editor-backdrop {
+    place-items: stretch center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  .editor-dialog {
+    max-height: calc(100vh - 24px);
+  }
+
+  .editor-head {
+    padding-top: 12px;
+    padding-bottom: 10px;
+  }
+
+  .editor-body {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  .editor-footer {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+}
+
+/* Keep dropdowns/input fields usable inside the scrolling area */
+.editor-body input,
+.editor-body select,
+.editor-body textarea {
+  flex: 0 0 auto;
+}
+
+/* Optional: slightly cleaner scrollbar */
+.editor-body::-webkit-scrollbar {
+  width: 8px;
+}
+
+.editor-body::-webkit-scrollbar-thumb {
+  background: rgba(120, 120, 120, 0.35);
+  border-radius: 999px;
+}
+
+.editor-body::-webkit-scrollbar-track {
+  background: transparent;
+}

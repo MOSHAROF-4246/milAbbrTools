@@ -1,0 +1,36 @@
+Mil Abbr Legacy Database Audit
+================================
+
+Source:
+database-migration/legacy/abbr-db.js
+
+Raw records:                         2226
+Valid records:                       2226
+Invalid records:                     0
+Unique full/abbr pairs:              2222
+Exact duplicate pair groups:         4
+Duplicate rows beyond first:         4
+Full forms with multiple abbrs:      3
+Abbrs with multiple full forms:      276
+Records containing terms:            2226
+Unique terms:                         3394
+
+Generated files:
+01-summary.json
+02-legacy-normalized.json
+03-invalid-records.json
+04-exact-duplicates.json
+05-one-full-multiple-abbr.json
+06-one-abbr-multiple-full.json
+07-terms-frequency.json
+
+IMPORTANT
+---------
+No Supabase data has been changed.
+
+This is an AUDIT-ONLY step. We preserve legacy "terms" without guessing whether
+they should become aliases, categories, search keywords, or another field.
+
+Next:
+Review 01-summary.json and the first entries of 07-terms-frequency.json.
+Then we will generate the final migration mapping and batch importer.

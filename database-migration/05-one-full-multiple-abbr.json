@@ -1,0 +1,23 @@
+[
+  {
+    "full": "Commander",
+    "abbreviations": [
+      "comd",
+      "Cdr"
+    ]
+  },
+  {
+    "full": "Short Take-off and Landing",
+    "abbreviations": [
+      "S/VTOL",
+      "V/STOL"
+    ]
+  },
+  {
+    "full": "Vertical Take-off and Landing",
+    "abbreviations": [
+      "S/VTOL",
+      "V/STOL"
+    ]
+  }
+]

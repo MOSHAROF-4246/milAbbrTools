@@ -1,0 +1,33 @@
+#!/bin/bash
+set -euo pipefail
+
+DAEMON_ID="com.milabbr.tools.runtime"
+SYSTEM_PLIST="/Library/LaunchDaemons/$DAEMON_ID.plist"
+SYSTEM_APP="/Library/Application Support/MilAbbrTools"
+
+console_user="$(stat -f "%Su" /dev/console 2>/dev/null || true)"
+
+# Stop previous system runtime before replacing files.
+launchctl bootout system "$SYSTEM_PLIST" >/dev/null 2>&1 || true
+pkill -f "$SYSTEM_APP/milabbr-runtime" >/dev/null 2>&1 || true
+
+# Remove the older per-user LaunchAgent architecture if present.
+if [ -n "$console_user" ] && [ "$console_user" != "root" ] && [ "$console_user" != "loginwindow" ]; then
+  user_uid="$(id -u "$console_user" 2>/dev/null || true)"
+  user_home="$(dscl . -read "/Users/$console_user" NFSHomeDirectory 2>/dev/null | awk '{print $2}')"
+
+  if [ -n "$user_uid" ] && [ -n "$user_home" ]; then
+    old_plist="$user_home/Library/LaunchAgents/$DAEMON_ID.plist"
+    launchctl bootout "gui/$user_uid" "$old_plist" >/dev/null 2>&1 || true
+    rm -f "$old_plist"
+  fi
+fi
+
+# Preserve only machine data/certificates across upgrades.
+rm -rf "$SYSTEM_APP/web"
+rm -rf "$SYSTEM_APP/runtime"
+rm -rf "$SYSTEM_APP/manifest"
+rm -rf "$SYSTEM_APP/tools"
+rm -f "$SYSTEM_APP/milabbr-runtime"
+
+exit 0
